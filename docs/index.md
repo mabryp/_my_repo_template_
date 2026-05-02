@@ -1,15 +1,25 @@
-# [Project Name]
+# [Project Name] — Wiki Index
 
-**Purpose:** _One sentence on what this project does._
+**Purpose:** Content catalog. Read this first before answering any query.  
+**Rule:** Update this file whenever a page is created or significantly changed.
 
-## Overview
+---
 
-_Brief description of the project._
+## Navigation
 
-## Quick Navigation
+- [Log](log.md) — append-only record of all ingests, queries, and lint passes
 
-<!-- Add links here as pages are created -->
+## Sources
 
-- [Architecture](architecture.md) — _add when created_
-- [Configuration](configuration.md) — _add when created_
-- [Known Issues](known-issues.md) — _add when created_
+<!-- Pages summarizing raw source documents -->
+<!-- - [Source Title](sources/name.md) — one-line summary -->
+
+## Entities
+
+<!-- Pages for key people, places, organizations, projects -->
+<!-- - [Entity Name](entities/name.md) — one-line summary -->
+
+## Concepts
+
+<!-- Pages synthesizing key ideas, themes, and topics -->
+<!-- - [Concept Name](topics/name.md) — one-line summary -->
