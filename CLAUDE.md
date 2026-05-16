@@ -119,18 +119,11 @@ When asked to health-check the wiki:
 
 ### Process
 
-9. **After any significant task, update Vikunja.**
-   Invoke the `scrum-master` agent to find the matching task, update it with completion
-   notes, and move it to the correct status bucket. Significant tasks include: new
-   features, bug fixes, refactors, dependency changes, resolved issues. A task is not
-   done until it is on the board.
+9. **After any significant project change, update the wiki.**
+   Update the relevant pages in `docs/`. Read `schema.md` first, identify affected pages
+   using the update triggers table, update those pages with correct interlinks, and
+   append to `docs/log.md`. The wiki should always reflect current project state.
 
-10. **After any significant project change, update the wiki.**
-    Invoke the `Documentation` agent to update the relevant pages in `docs/`. Brief it
-    to read `schema.md` first, identify affected pages using the update triggers table,
-    update those pages with correct interlinks, and append to `log.md`. The wiki should
-    always reflect current project state.
-
-11. **The wiki is the living record of this project.**
+10. **The wiki is the living record of this project.**
     Any time you make a change, ask: does the wiki reflect the new state? If not, that
     is part of the task — update it before closing.
